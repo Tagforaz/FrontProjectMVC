@@ -1,0 +1,152 @@
+﻿<main>
+    <div id="default-carousel" class="relative w-full" data-carousel="slide">
+        <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="~/assets/images/ASKK_S1_1920x1080_EN.jpg"
+                     class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                     alt="ask-img" />
+            </div>
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="~/assets/images/GIBI_S6_1920x1080_EN.jpg"
+                     class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                     alt="gibi-img" />
+            </div>
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="~/assets/images/KARMA3_S1_1920x1080_TR.jpg"
+                     class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                     alt="karma-img" />
+            </div>
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="~/assets/images/NEMLI_S3_1920x1080_TR.jpg"
+                     class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                     alt="nemli-img" />
+            </div>
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="~/assets/images/KONSLR_S4_1920x1080_TR.jpg"
+                     class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                     alt="kon-img" />
+            </div>
+        </div>
+        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+            <button type="button"
+                    class="w-3 h-3 rounded-full"
+                    aria-current="true"
+                    aria-label="Slide 1"
+                    data-carousel-slide-to="0"></button>
+            <button type="button"
+                    class="w-3 h-3 rounded-full"
+                    aria-current="false"
+                    aria-label="Slide 2"
+                    data-carousel-slide-to="1"></button>
+            <button type="button"
+                    class="w-3 h-3 rounded-full"
+                    aria-current="false"
+                    aria-label="Slide 3"
+                    data-carousel-slide-to="2"></button>
+            <button type="button"
+                    class="w-3 h-3 rounded-full"
+                    aria-current="false"
+                    aria-label="Slide 4"
+                    data-carousel-slide-to="3"></button>
+            <button type="button"
+                    class="w-3 h-3 rounded-full"
+                    aria-current="false"
+                    aria-label="Slide 5"
+                    data-carousel-slide-to="4"></button>
+        </div>
+        <button type="button"
+                class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-prev>
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                <svg class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180"
+                     aria-hidden="true"
+                     xmlns="http://www.w3.org/2000/svg"
+                     fill="none"
+                     viewBox="0 0 6 10">
+                    <path stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M5 1 1 5l4 4" />
+                </svg>
+                <span class="sr-only">Previous</span>
+            </span>
+        </button>
+        <button type="button"
+                class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-next>
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                <svg class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180"
+                     aria-hidden="true"
+                     xmlns="http://www.w3.org/2000/svg"
+                     fill="none"
+                     viewBox="0 0 6 10">
+                    <path stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="m1 9 4-4-4-4" />
+                </svg>
+                <span class="sr-only">Next</span>
+            </span>
+        </button>
+    </div>
+    <div class="live-channels">
+        <h2>Live Channels</h2>
+        <div class="ctg-channel">
+            <a class="channel-card" href="#">
+                <img src="~/assets/images/CHANNEL_TV8.jpg" alt="tv8" />
+            </a>
+            <a class="channel-card" href="#">
+                <img src="~/assets/images/CHANNEL_TV8_5.jpg" alt="tv8,5" />
+            </a>
+        </div>
+    </div>
+    <section class="featured">
+        <div class="feature-head">
+            <h2>Featured</h2>
+        </div>
+        <div class="feature-scroller">
+            <div class="feature-controls">
+                <button class="feature-btn" id="featPrev" aria-label="Previous">
+                    &#10094;
+                </button>
+                <button class="feature-btn" id="featNext" aria-label="Next">
+                    &#10095;
+                </button>
+            </div>
+            <div class="feature-track" id="movies" aria-live="polite"></div>
+        </div>
+    </section>
+    <div class="categories">
+        <h2>Categories</h2>
+        <div class="ctg-grid">
+            <a class="ctg-card" href="#">
+                <img src="~/assets/images/664b4ddb23eec600172f52b2.png"
+                     alt="competition-card" />
+                <span>Competitions</span>
+            </a>
+            <a class="ctg-card" href="#">
+                <img src="~/assets/images/664b4ddea6f5470018b3ac8b.png"
+                     alt="documentaries-card" />
+                <span>Documentaries</span>
+            </a>
+            <a class="ctg-card" href="#">
+                <img src="~/assets/images/664b4de7a6f5470018b3ac8c.png"
+                     alt="kids-card" />
+                <span>Kids</span>
+            </a>
+            <a class="ctg-card" href="#">
+                <img src="~/assets/images/664b4dd6a6f5470018b3ac8a.png"
+                     alt="program-card" />
+                <span>Program</span>
+            </a>
+
+            <a class="ctg-card" href="#">
+                <img src="~/assets/images/664b4deca6f5470018b3ac8d.png"
+                     alt="series-card" />
+                <span>Series</span>
+            </a>
+        </div>
+    </div>
+</main>

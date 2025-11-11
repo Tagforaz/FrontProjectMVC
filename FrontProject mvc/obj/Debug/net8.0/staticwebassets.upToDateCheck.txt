@@ -1,0 +1,37 @@
+wwwroot\assets\css\details.css
+wwwroot\assets\css\style.css
+wwwroot\assets\images\6618e6d729fbc80018bdcbb1.png
+wwwroot\assets\images\664b4dd6a6f5470018b3ac8a.png
+wwwroot\assets\images\664b4ddb23eec600172f52b2.png
+wwwroot\assets\images\664b4ddea6f5470018b3ac8b.png
+wwwroot\assets\images\664b4de7a6f5470018b3ac8c.png
+wwwroot\assets\images\664b4deca6f5470018b3ac8d.png
+wwwroot\assets\images\Apple Store.png
+wwwroot\assets\images\ASKK_S1_1920x1080_EN.jpg
+wwwroot\assets\images\CHANNEL_TV8.jpg
+wwwroot\assets\images\CHANNEL_TV8_5.jpg
+wwwroot\assets\images\GIBI_S6_1920x1080_EN.jpg
+wwwroot\assets\images\Google Play.png
+wwwroot\assets\images\KARAKEN_S1_1920x1080_TR.jpg
+wwwroot\assets\images\KARMA3_S1_1920x1080_TR.jpg
+wwwroot\assets\images\KARSILASMA_S2_1920x1080_EN.jpg
+wwwroot\assets\images\KONSLR_S4_1920x1080_TR.jpg
+wwwroot\assets\images\NEMLI_S3_1920x1080_TR.jpg
+wwwroot\assets\images\SADARK_S1_1920x1080_EN.jpg
+wwwroot\assets\images\SIZDIN_S1_1920x1080_EN.jpg
+wwwroot\assets\images\svg-image-1 (1).svg
+wwwroot\assets\images\svg-image-1.jpg
+wwwroot\assets\images\svg-image-1.png
+wwwroot\assets\images\svg-image-16.png
+wwwroot\assets\images\svg-image-17.png
+wwwroot\assets\images\svg-image-18.png
+wwwroot\assets\images\svg-image-19.png
+wwwroot\assets\images\svg-image-2 (1).svg
+wwwroot\assets\images\svg-image-2.png
+wwwroot\assets\images\svg-image-20.png
+wwwroot\assets\images\svg-image-3.png
+wwwroot\assets\images\svg-image-3.svg
+wwwroot\assets\images\svg-image-4.svg
+wwwroot\assets\images\TERTEMIZ_S1_1920x1080_EN.jpg
+wwwroot\assets\js\details.js
+wwwroot\assets\js\main.js
